@@ -466,6 +466,16 @@
     "lng": -4.834
   },
   {
+    "name": "IWASH TÍJOLA",
+    "city": "Tíjola",
+    "province": "Almería",
+    "address": "Calle Sevilla, 1 Almería",
+    "geocode_status": "unresolved",
+    "geocode_query_hash": "ce3b74d78b62c71f92f20176408cc5c3badaac3a9e2e260f07ad874b0396fc05",
+    "geocode_reason": "CartoCiudad no devolvió un portal con coordenadas que coincida con la dirección",
+    "geocoded_at": "2026-12-01T10:54:22+00:00"
+  },
+  {
     "name": "IWASH TORREMOLINOS",
     "city": "Torremolinos",
     "province": "Málaga",
@@ -524,10 +534,12 @@
   {
     "name": "IWASH VITORIA",
     "city": "Vitoria",
-    "province": "Álava",
-    "address": "Calle Pío XII, nº 16, Bajo, Local 02",
-    "lat": 42.8467,
-    "lng": -2.6716
+    "province": "Araba/Álava",
+    "address": "AVDA. DE LOS OLMOS, 1, OFICINA 210",
+    "geocode_status": "unresolved",
+    "geocode_query_hash": "683f37bea3f6fed1ed4852164824295f942e885649f8c8023925b576049dcd2d",
+    "geocode_reason": "CartoCiudad no devolvió un portal con coordenadas que coincida con la dirección",
+    "geocoded_at": "2026-12-01T10:54:19+00:00"
   },
   {
     "name": "IWASH YEPES",
